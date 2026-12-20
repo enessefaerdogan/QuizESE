@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Dec 19 2026 18:19:07 GMT+0300 (Türkiye Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://sandbox.smod.com.tr/sap/opu/odata/sap/ZHR_QUIZ_ESE_SRV",
+    "appName": "appui",
+    "appTitle": "App Title",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "com.smod.ux.quizese",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.71.67",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.33.0",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

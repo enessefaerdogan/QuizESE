@@ -1,0 +1,131 @@
+{
+  "_version": "1.17.0",
+  "sap.app": {
+    "id": "com.smod.ux.quizese.appui",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.33.0",
+      "toolsId": "7e78b658-634a-4fac-ab14-7a821e61d203"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/sap/opu/odata/sap/ZHR_QUIZ_ESE_SRV/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.71.67",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.smod.ux.quizese.appui.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+"routing": {
+  "config": {
+    "routerClass": "sap.m.routing.Router",
+    "viewType": "XML",
+    "async": true,
+    "viewPath": "com.smod.ux.quizese.appui.view",
+    "controlAggregation": "pages",
+    "controlId": "app",
+    "clearControlAggregation": false
+  },
+  "routes": [
+    {
+      "name": "RouteMain",
+      "pattern": "",
+      "target": "TargetMain"
+    },
+    {
+      "name": "RouteQuestion",
+      "pattern": "question",
+      "target": "TargetQuestion"
+    },
+    {
+      "name": "RouteResult",
+      "pattern": "result",
+      "target": "TargetResult"
+    }
+  ],
+  "targets": {
+    "TargetMain": {
+      "viewId": "Main",
+      "viewName": "Main",
+      "transition": "slide"
+    },
+    "TargetQuestion": {
+      "viewId": "Question",
+      "viewName": "Question",
+      "transition": "slide"
+    },
+    "TargetResult": {
+      "viewId": "Result",
+      "viewName": "Result",
+      "transition": "slide"
+    }
+  }
+},
+    "rootView": {
+      "viewName": "com.smod.ux.quizese.appui.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "App"
+    }
+  }
+}

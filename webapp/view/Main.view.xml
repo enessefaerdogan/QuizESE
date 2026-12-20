@@ -1,0 +1,95 @@
+<mvc:View
+    controllerName="com.smod.ux.quizese.appui.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page showHeader="false" class="quizPage">
+        <content>
+            <VBox alignItems="Center" class="quizShell">
+
+                <HBox width="100%" alignItems="Center"
+                    justifyContent="SpaceBetween"
+                    class="quizHeader">
+                    <HBox alignItems="Center">
+                        <core:Icon src="sap-icon://competitor"
+                            size="1.8rem" class="quizLogo"/>
+                        <VBox>
+                            <Title text="SAP Quiz Challenge"
+                                level="H2"/>
+                            <Text text="Bilgi Yarışması"/>
+                        </VBox>
+                    </HBox>
+                </HBox>
+
+                <VBox alignItems="Center"
+                    class="quizHero">
+                    <core:Icon src="sap-icon://education"
+                        size="4rem" class="heroIcon"/>
+                    <Title text="Bilgini Test Et!"
+                        level="H1" class="heroTitle"/>
+                    <Text
+                        text="SAP dünyasındaki bilgini keşfet, yarışmaya katıl ve zirveye ulaş."
+                        textAlign="Center"
+                        class="heroDescription"/>
+                </VBox>
+
+                <HBox justifyContent="Center"
+                    wrap="Wrap" class="quizStats">
+
+                    <VBox alignItems="Center"
+                        class="statCard">
+                        <core:Icon src="sap-icon://question-mark"
+                            size="1.5rem"/>
+                        <Title text="10"/>
+                        <Text text="Soru"/>
+                    </VBox>
+
+                    <VBox alignItems="Center"
+                        class="statCard">
+                        <core:Icon src="sap-icon://favorite"
+                            size="1.5rem"/>
+                        <Title text="100"/>
+                        <Text text="Maksimum puan"/>
+                    </VBox>
+
+                    <VBox alignItems="Center"
+                        class="statCard">
+                        <core:Icon src="sap-icon://accept"
+                            size="1.5rem"/>
+                        <Title text="10"/>
+                        <Text text="Soru başı puan"/>
+                    </VBox>
+
+                </HBox>
+
+                <VBox class="entryCard">
+                    <Title text="Yarışmaya Katıl"
+                        level="H2"/>
+                    <Text text="Başlamak için adınızı girin."
+                        class="sapUiSmallMarginBottom"/>
+
+                    <Label text="Adınız ve soyadınız"
+                        labelFor="playerInput"/>
+
+                    <Input id="playerInput"
+                        value="{quiz>/player}"
+                        placeholder="Adınızı giriniz..."
+                        maxLength="50"
+                        submit=".onStart"/>
+
+                    <Button text="Yarışmayı Başlat"
+                        icon="sap-icon://navigation-right-arrow"
+                        iconFirst="false"
+                        type="Emphasized"
+                        width="100%"
+                        press=".onStart"
+                        class="sapUiSmallMarginTop"/>
+
+                </VBox>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,115 @@
+<mvc:View
+    controllerName="com.smod.ux.quizese.appui.controller.Result"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page showHeader="false" class="quizPage">
+        <content>
+            <VBox class="quizShell" alignItems="Center">
+
+                <VBox alignItems="Center" class="resultHero">
+
+                    <core:Icon
+                        src="sap-icon://competitor"
+                        size="4rem"
+                        class="resultTrophy"/>
+
+                    <Title text="Yarışma Tamamlandı!"
+                        level="H1"
+                        class="heroTitle"/>
+
+                    <Text
+                        text="{= 'Tebrikler, ' + ${quiz>/player} + '!' }"/>
+
+                    <Title
+                        text="{= ${quiz>/score} + ' / ' + ${quiz>/totalPoints} }"
+                        class="resultScore"/>
+
+                    <Text text="Toplam Puanınız"/>
+
+                    <ProgressIndicator
+                        width="100%"
+                        percentValue="{quiz>/resultPercent}"
+                        displayValue="{= '%' + ${quiz>/resultPercent} }"
+                        state="Success"
+                        class="sapUiMediumMarginTop"/>
+
+                    <ObjectStatus
+                        text="{quiz>/saveStatus}"
+                        state="{quiz>/saveState}"
+                        class="sapUiSmallMarginTop"/>
+
+                    <Button
+                        text="Skoru Tekrar Kaydet"
+                        visible="{quiz>/saveFailed}"
+                        press=".onRetrySave"/>
+
+                </VBox>
+
+                <VBox class="leaderboardCard">
+
+                    <Toolbar>
+                        <core:Icon
+                            src="sap-icon://competitor"
+                            color="#0070f2"
+                            size="1.4rem"/>
+                        <Title text="Liderlik Tablosu"/>
+                        <ToolbarSpacer/>
+                        <Button
+                            icon="sap-icon://refresh"
+                            type="Transparent"
+                            press=".onRefresh"/>
+                    </Toolbar>
+
+                    <Table
+                        items="{quiz>/leaderboard}"
+                        noDataText="Henüz skor kaydı bulunamadı.">
+
+                        <columns>
+                            <Column width="4rem">
+                                <Text text="Sıra"/>
+                            </Column>
+                            <Column>
+                                <Text text="Oyuncu"/>
+                            </Column>
+                            <Column hAlign="End">
+                                <Text text="Puan"/>
+                            </Column>
+                        </columns>
+
+                        <items>
+                            <ColumnListItem>
+                                <cells>
+                                    <ObjectNumber number="{quiz>rank}"/>
+                                    <HBox alignItems="Center">
+                                        <core:Icon
+                                            src="sap-icon://person-placeholder"
+                                            class="sapUiTinyMarginEnd"/>
+                                        <Text text="{quiz>Plynm}"/>
+                                    </HBox>
+                                    <ObjectNumber
+                                        number="{quiz>TtScr}"
+                                        unit="Puan"
+                                        state="Success"/>
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+
+                    </Table>
+
+                </VBox>
+
+                <Button
+                    text="Tekrar Oyna"
+                    icon="sap-icon://restart"
+                    type="Emphasized"
+                    width="16rem"
+                    press=".onRestart"
+                    class="sapUiMediumMarginTop"/>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

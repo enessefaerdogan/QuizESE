@@ -1,0 +1,123 @@
+<mvc:View
+    controllerName="com.smod.ux.quizese.appui.controller.Question"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page showHeader="false" class="quizPage">
+        <content>
+            <VBox class="quizShell" alignItems="Center">
+
+                <HBox width="100%"
+                    justifyContent="SpaceBetween"
+                    alignItems="Center"
+                    class="quizHeader">
+
+                    <HBox alignItems="Center">
+                        <core:Icon src="sap-icon://competitor"
+                            size="1.8rem"
+                            class="quizLogo"/>
+                        <VBox>
+                            <Title text="SAP Quiz Challenge"/>
+                            <Text text="{quiz>/player}"/>
+                        </VBox>
+                    </HBox>
+
+                    <ObjectNumber
+                        number="{quiz>/score}"
+                        unit="Puan"
+                        state="Success"/>
+                </HBox>
+
+                <VBox class="questionContainer">
+
+                    <HBox justifyContent="SpaceBetween"
+                        alignItems="Center">
+
+                        <Title
+                            text="{= 'Soru ' + (${quiz>/currentIndex} + 1) + ' / ' + ${quiz>/questions}.length }"
+                            level="H3"/>
+
+                        <ObjectStatus
+                            text="{= ${quiz>/current/Poits} + ' Puan' }"
+                            state="Information"/>
+
+                    </HBox>
+
+                    <ProgressIndicator
+                        percentValue="{quiz>/progress}"
+                        displayValue="{quiz>/progressText}"
+                        state="Information"
+                        class="sapUiSmallMarginTop sapUiSmallMarginBottom"/>
+
+                    <VBox class="questionCard">
+
+                        <Text text="BİLGİ YARIŞMASI"
+                            class="questionLabel"/>
+
+                        <Text
+                            text="{quiz>/current/Qtext}"
+                            class="questionTitle"/>
+
+                        <Button
+                            text="{= 'A.  ' + ${quiz>/current/Optna} }"
+                            width="100%"
+                            press=".onAnswer"
+                            class="answerButton">
+                            <customData>
+                                <core:CustomData key="answer" value="A"/>
+                            </customData>
+                        </Button>
+
+                        <Button
+                            text="{= 'B.  ' + ${quiz>/current/Optnb} }"
+                            width="100%"
+                            press=".onAnswer"
+                            class="answerButton">
+                            <customData>
+                                <core:CustomData key="answer" value="B"/>
+                            </customData>
+                        </Button>
+
+                        <Button
+                            text="{= 'C.  ' + ${quiz>/current/Optnc} }"
+                            width="100%"
+                            press=".onAnswer"
+                            class="answerButton">
+                            <customData>
+                                <core:CustomData key="answer" value="C"/>
+                            </customData>
+                        </Button>
+
+                        <Button
+                            text="{= 'D.  ' + ${quiz>/current/Optnd} }"
+                            width="100%"
+                            press=".onAnswer"
+                            class="answerButton">
+                            <customData>
+                                <core:CustomData key="answer" value="D"/>
+                            </customData>
+                        </Button>
+
+                    </VBox>
+
+                    <HBox justifyContent="SpaceBetween"
+                        alignItems="Center"
+                        class="sapUiSmallMarginTop">
+
+                        <Button text="Yarışmadan Çık"
+                            icon="sap-icon://decline"
+                            type="Transparent"
+                            press=".onExit"/>
+
+                        <Text text="Devam etmek için bir şık seçin."/>
+
+                    </HBox>
+
+                </VBox>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

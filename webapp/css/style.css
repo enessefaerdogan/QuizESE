@@ -1,0 +1,298 @@
+.quizPage {
+    background: #f0f4f9 !important;
+}
+
+.quizShell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    box-sizing: border-box;
+}
+
+.quizHeader {
+    background: #ffffff;
+    padding: 20px 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(15, 42, 67, 0.06);
+    box-sizing: border-box;
+}
+
+.quizLogo {
+    color: #0070f2;
+    margin-right: 16px;
+}
+
+.quizHero {
+    padding: 48px 16px 28px;
+}
+
+.heroIcon {
+    color: #0070f2;
+    background: #e2edff;
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.heroTitle {
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    color: #102a43 !important;
+    margin-bottom: 12px;
+}
+
+.heroDescription {
+    color: #64748b !important;
+    font-size: 1rem !important;
+    max-width: 480px;
+    line-height: 1.6;
+}
+
+.quizStats {
+    width: 100%;
+    max-width: 650px;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.statCard {
+    flex: 1;
+    min-width: 130px;
+    padding: 24px 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(15, 42, 67, 0.04);
+    box-sizing: border-box;
+}
+
+.statCard .sapUiIcon {
+    color: #0070f2;
+    margin-bottom: 12px;
+}
+
+.statCard .sapMTitle {
+    font-size: 1.8rem !important;
+    font-weight: 700;
+    color: #102a43;
+}
+
+.statCard .sapMText {
+    color: #64748b;
+}
+
+.entryCard {
+    width: 100%;
+    max-width: 650px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 30px rgba(15, 42, 67, 0.06);
+    box-sizing: border-box;
+}
+
+.entryCard .sapMTitle {
+    font-weight: 700;
+    color: #102a43;
+    margin-bottom: 8px;
+}
+
+.entryCard .sapMInputBaseContentWrapper {
+    border-radius: 8px;
+}
+
+.entryCard .sapMBtnInner {
+    border-radius: 8px;
+}
+
+.quizFooter {
+    color: #94a3b8 !important;
+    margin-top: 32px;
+    font-size: 0.8rem !important;
+}
+
+@media (max-width: 600px) {
+    .quizShell {
+        padding: 16px;
+    }
+
+    .quizHeader {
+        padding: 16px;
+    }
+
+    .quizHero {
+        padding: 32px 8px 24px;
+    }
+
+    .heroTitle {
+        font-size: 1.8rem !important;
+    }
+
+    .statCard {
+        min-width: 90px;
+        padding: 16px 8px;
+    }
+
+    .entryCard {
+        padding: 20px;
+    }
+
+    .quizStats {
+        gap: 8px;
+    }
+}
+
+.questionContainer {
+    width: 100%;
+    max-width: 850px;
+    margin-top: 32px;
+}
+
+.questionCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 32px;
+    margin-top: 16px;
+    box-shadow: 0 8px 30px rgba(15, 42, 67, 0.06);
+    box-sizing: border-box;
+}
+
+.questionLabel {
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px;
+    color: #0070f2 !important;
+    margin-bottom: 16px;
+}
+
+.questionTitle {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+    color: #102a43 !important;
+    margin-bottom: 28px;
+}
+
+.answerButton {
+    height: auto !important;
+    margin-bottom: 14px;
+}
+
+.answerButton .sapMBtnInner {
+    height: auto !important;
+    min-height: 64px;
+    border: 1px solid #dce4ed !important;
+    background: #f8fafc !important;
+    border-radius: 12px !important;
+    text-align: left !important;
+    padding: 16px 20px !important;
+    color: #102a43 !important;
+    transition: all 0.2s ease;
+}
+
+.answerButton .sapMBtnContent {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+.answerButton:hover .sapMBtnInner {
+    background: #e8f2ff !important;
+    border-color: #0070f2 !important;
+    color: #0070f2 !important;
+    transform: translateY(-2px);
+}
+
+.questionContainer .sapMPI {
+    border-radius: 20px;
+    height: 18px;
+}
+
+.resultHero {
+    width: 100%;
+    max-width: 850px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    box-shadow: 0 8px 30px rgba(15, 42, 67, 0.06);
+}
+
+.resultTrophy {
+    color: #d97706;
+    background: #fef3c7;
+    padding: 24px;
+    border-radius: 24px;
+    margin-bottom: 24px;
+}
+
+.resultScore {
+    font-size: 3.5rem !important;
+    font-weight: 800 !important;
+    color: #0070f2 !important;
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+.leaderboardCard {
+    width: 100%;
+    max-width: 850px;
+    background: #ffffff;
+    padding: 24px;
+    margin-top: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 30px rgba(15, 42, 67, 0.06);
+}
+
+.leaderboardCard .sapMTB {
+    background: transparent !important;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 12px;
+}
+
+.leaderboardCard .sapMListTblHeaderCell {
+    background: #f1f5f9;
+}
+
+.leaderboardCard .sapMListTblCell {
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+@media (max-width: 600px) {
+    .questionCard {
+        padding: 20px;
+    }
+
+    .questionTitle {
+        font-size: 1.2rem !important;
+    }
+
+    .questionContainer {
+        margin-top: 20px;
+    }
+
+    .resultHero {
+        padding: 24px;
+    }
+
+    .resultScore {
+        font-size: 2.5rem !important;
+    }
+
+    .leaderboardCard {
+        padding: 12px;
+    }
+
+    .answerButton .sapMBtnInner {
+        min-height: 54px;
+        padding: 12px !important;
+    }
+}
